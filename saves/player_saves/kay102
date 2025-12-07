@@ -1,0 +1,10 @@
+{
+    "id": 584154783443582986,
+    "name": "kay102",
+    "money": 4.0,
+    "adventurer": {
+        "name": "joe",
+        "max_health": 10,
+        "health": 10
+    }
+}
